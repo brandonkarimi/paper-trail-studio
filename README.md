@@ -37,5 +37,5 @@ python3 scripts/check_workflow.py
 Herdr live run: `herdr`, split 5 panes, one agent per pane (see `docs/herdr-setup.md`).
 
 ## Submission
-- Code: this repo (GitHub link to be added when Brandon approves the repo).
+- Code: https://github.com/brandonkarimi/paper-trail-studio (public, pushed Dec 4, 2026, commit e0a27058, 31 files on main).
 - Demo video: 1-2 min, Brandon publishes (YouTube) and submits via the course Google Form, as with Assignments 2-4.
