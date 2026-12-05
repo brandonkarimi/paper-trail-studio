@@ -45,8 +45,3 @@ python3 scripts/check_workflow.py
 ```
 
 To run the team live: `herdr`, split 5 panes, one agent per pane. See `docs/herdr-setup.md`.
-
-## Submission
-
-- Code: this repo.
-- Demo video: 1 to 2 minutes. I publish it on YouTube and submit both links in the course Google Form.
